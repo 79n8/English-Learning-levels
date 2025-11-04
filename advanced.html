@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Level</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>المستوى المحترف</h1>
+  <p class="instruction">اختر الإجابة الصحيحة:</p>
+  <div class="question" id="question">Choose the correct form: If I ___ more time, I would travel.</div>
+  <div class="answers">
+    <button class="answer" onclick="checkAnswer(this, true)">had</button><button class="answer" onclick="checkAnswer(this, false)">have</button><button class="answer" onclick="checkAnswer(this, false)">has</button>
+  </div>
+  <button class="translate-btn" onclick="showTranslation()">
+    ترجمة
+  </button>
+  <p id="translation" class="translation"></p>
+  <a href="index.html" class="back-btn">الرجوع للقائمة</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
